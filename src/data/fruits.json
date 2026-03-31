@@ -1,0 +1,79 @@
+[
+  {
+    "name": "Galaxy Empyrean Kitsune",
+    "type": "Beast",
+    "rarity": "Mythical",
+    "price": "8,000,000",
+    "icon": "🦊✨",
+    "imageUrl": "https://vignette.wikia.nocookie.net/blox-fruits/images/e/e4/Kitsune_Icon.png",
+    "value": "7.17B",
+    "trend": "Overpaid",
+    "demand": "10/10"
+  },
+  {
+    "name": "West Dragon",
+    "type": "Beast",
+    "rarity": "Mythical",
+    "price": "15,000,000",
+    "icon": "🐉💨",
+    "imageUrl": "https://vignette.wikia.nocookie.net/blox-fruits/images/b/b3/Dragon_Icon.png",
+    "value": "3.7B",
+    "trend": "Overpaid",
+    "demand": "10/10"
+  },
+  {
+    "name": "East Dragon",
+    "type": "Beast",
+    "rarity": "Mythical",
+    "price": "15,000,000",
+    "icon": "🐉🌊",
+    "imageUrl": "https://vignette.wikia.nocookie.net/blox-fruits/images/b/b3/Dragon_Icon.png",
+    "value": "3.2B",
+    "trend": "Stable",
+    "demand": "9.5/10"
+  },
+  {
+    "name": "Kitsune",
+    "type": "Beast",
+    "rarity": "Mythical",
+    "price": "8,000,000",
+    "icon": "🦊",
+    "imageUrl": "https://vignette.wikia.nocookie.net/blox-fruits/images/e/e4/Kitsune_Icon.png",
+    "value": "490M",
+    "trend": "Stable",
+    "demand": "9/10"
+  },
+  {
+    "name": "Leopard",
+    "type": "Beast",
+    "rarity": "Mythical",
+    "price": "5,000,000",
+    "icon": "🐆",
+    "imageUrl": "https://placehold.co/128x128/zinc/white?text=Leopard",
+    "value": "45M",
+    "trend": "Stable",
+    "demand": "8/10"
+  },
+  {
+    "name": "Dough",
+    "type": "Elemental",
+    "rarity": "Mythical",
+    "price": "2,800,000",
+    "icon": "🍩",
+    "imageUrl": "https://placehold.co/128x128/zinc/white?text=Dough",
+    "value": "25M",
+    "trend": "Rising",
+    "demand": "9/10"
+  },
+  {
+    "name": "T-Rex",
+    "type": "Beast",
+    "rarity": "Mythical",
+    "price": "2,700,000",
+    "icon": "🦖",
+    "imageUrl": "https://placehold.co/128x128/zinc/white?text=T-Rex",
+    "value": "20M",
+    "trend": "Dropping",
+    "demand": "8/10"
+  }
+]

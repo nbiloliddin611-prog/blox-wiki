@@ -1,0 +1,10 @@
+[
+  { "name": "Dark Blade", "type": "Sword", "rarity": "Mythical", "price": "1200 Robux", "icon": "🗡️", "imageUrl": "https://vignette.wikia.nocookie.net/blox-fruits/images/4/4a/Dark_Blade_Icon.png" },
+  { "name": "True Triple Katana", "type": "Sword", "rarity": "Mythical", "price": "2,000,000", "icon": "⚔️", "imageUrl": "https://placehold.co/128x128/zinc/white?text=TTK" },
+  { "name": "Cursed Dual Katana", "type": "Sword", "rarity": "Mythical", "price": "Crafted", "icon": "👻", "imageUrl": "https://placehold.co/128x128/zinc/white?text=CDK" },
+  { "name": "Saber", "type": "Sword", "rarity": "Legendary", "price": "Boss Drop", "icon": "🗡️", "imageUrl": "https://placehold.co/128x128/zinc/white?text=Saber" },
+  { "name": "Shisui", "type": "Sword", "rarity": "Legendary", "price": "2,000,000", "icon": "🔪", "imageUrl": "https://placehold.co/128x128/zinc/white?text=Shisui" },
+  { "name": "Soul Cane", "type": "Sword", "rarity": "Rare", "price": "750,000", "icon": "🦯", "imageUrl": "https://placehold.co/128x128/zinc/white?text=Soul+C." },
+  { "name": "Shark Saw", "type": "Sword", "rarity": "Uncommon", "price": "Boss Drop", "icon": "🦈", "imageUrl": "https://placehold.co/128x128/zinc/white?text=Shark" },
+  { "name": "Katana", "type": "Sword", "rarity": "Common", "price": "1,000", "icon": "🗡️", "imageUrl": "https://placehold.co/128x128/zinc/white?text=Katana" }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "code": "LIGHTNINGABUSE",
+    "reward": "2x EXP",
+    "isNew": true
+  },
+  {
+    "code": "KITT_RESET",
+    "reward": "Stat Reset",
+    "isNew": true
+  },
+  {
+    "code": "Sub2CaptainMaui",
+    "reward": "2x EXP",
+    "isNew": false
+  }
+]

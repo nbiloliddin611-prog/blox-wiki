@@ -1,0 +1,78 @@
+{
+  "active": [
+    {
+      "code": "INSANE530KCCUTYSM",
+      "status": "new",
+      "levelReq": "TBD / 10k+",
+      "reward": "35x Passive Shard, 4x Secret Chest, 95x Clan Reroll, 3x Aura Crate, 2x Cosmetic Crate."
+    },
+    {
+      "code": "TYFOR515KCCU",
+      "status": "new",
+      "levelReq": "TBD / 10k+",
+      "reward": "35x Passive Shard, 4x Secret Chest, 95x Clan Reroll, 3x Aura Crate, 2x Cosmetic Crate."
+    },
+    {
+      "code": "THEHUGE500KCCU",
+      "status": "new",
+      "levelReq": "TBD / 10k+",
+      "reward": "35x Passive Shard, 4x Secret Chest, 95x Clan Reroll, 3x Aura Crate, 2x Cosmetic Crate."
+    },
+    {
+      "code": "BIGGESTUPDATENEXT",
+      "status": "new",
+      "levelReq": "TBD / 10k+",
+      "reward": "50x Passive Shard, 5x Secret Chest, 100x Clan Reroll, 5x Aura Crate, 5x Cosmetic Crate."
+    },
+    {
+      "code": "TYFOR115KFOLLOW",
+      "status": "new",
+      "levelReq": "TBD / 10k+",
+      "reward": "$250k, 500 Gems, 5x Power Shard, 15x Passive Shard, 25x Clan Reroll, 60x Trait Reroll, 75x Race Reroll, 50x Haki Color Reroll."
+    },
+    {
+      "code": "MOONUPDATE",
+      "status": "new",
+      "levelReq": "TBD / 10k+",
+      "reward": "$350k, 500 Gems, 5x Power Shard, 10x Passive Shard, 15x Clan Reroll, 40x Trait Reroll, 50x Race Reroll, 25x Haki Color Reroll."
+    },
+    {
+      "code": "SEA2NEXTUPDATE",
+      "status": "new",
+      "levelReq": "TBD / 10k+",
+      "reward": "$250k, 500 Gems, 10x Passive Shard, 20x Clan Reroll, 50x Trait Reroll, 65x Race Reroll, 30x Haki Color Reroll."
+    }
+  ],
+  "expired": [
+    {
+      "code": "WOAHHH455KCCU",
+      "reward": "Lv 10k",
+      "status": "expired"
+    },
+    {
+      "code": "485KCCUTYSMMM",
+      "reward": "Lv 10k",
+      "status": "expired"
+    },
+    {
+      "code": "470KCCUISCRAZY",
+      "reward": "Lv 10k",
+      "status": "expired"
+    },
+    {
+      "code": "TYFOR440KCCU",
+      "reward": "Lv 10k",
+      "status": "expired"
+    },
+    {
+      "code": "305KCCUTYSMGUYS",
+      "reward": "Unknown",
+      "status": "expired"
+    },
+    {
+      "code": "290KCCUSOMUCH",
+      "reward": "Unknown",
+      "status": "expired"
+    }
+  ]
+}
