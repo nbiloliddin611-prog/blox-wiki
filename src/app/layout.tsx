@@ -16,6 +16,9 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Blox Guide - Fast Blox Fruits Wiki",
   description: "The fastest, cleanest database for Blox Fruits. Discover fruits, swords, and fighting styles.",
+  verification: {
+    google: "dfftfumDFIptThPW6q8oltjBMH_PA_hDJqb_vnBqzrE",
+  }
 };
 
 export default function RootLayout({

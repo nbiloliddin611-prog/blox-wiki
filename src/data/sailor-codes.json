@@ -1,6 +1,41 @@
 {
   "active": [
     {
+      "code": "605KCCUINSANEMILESTONE",
+      "reward": "25x Power Shard, 35x Passive Shard, 4x Secret Chest, 100x Clan Reroll, 5x Aura Crate, 4x Cosmetic Crate (Untradeable)",
+      "isNew": true
+    },
+    {
+      "code": "590KCCUTYSMGUYS",
+      "reward": "25x Power Shard, 35x Passive Shard, 4x Secret Chest, 100x Clan Reroll, 3x Aura Crate, 2x Cosmetic Crate (Untradeable)",
+      "isNew": true
+    },
+    {
+      "code": "575KCCUWOWWWW",
+      "reward": "25x Power Shard, 35x Passive Shard, 4x Secret Chest, 100x Clan Reroll, 3x Aura Crate, 2x Cosmetic Crate (Untradeable)",
+      "isNew": true
+    },
+    {
+      "code": "560KCCUWEREINSANEE",
+      "reward": "35x Passive Shard, 4x Secret Chest (Untradeable), 95x Clan Reroll (Untradeable), 3x Aura Crate (Untradeable), 2x Cosmetic Crate (Untradeable)",
+      "isNew": true
+    },
+    {
+      "code": "545KCCULETSGO",
+      "reward": "35x Passive Shard, 4x Secret Chest (Untradeable), 95x Clan Reroll (Untradeable), 3x Aura Crate (Untradeable), 2x Cosmetic Crate (Untradeable)",
+      "isNew": true
+    },
+    {
+      "code": "SORRYFORRESTARTONLYONETONIGHTT",
+      "reward": "35x Passive Shard, 4x Secret Chest (Untradeable), 95x Clan Reroll (Untradeable), 3x Aura Crate (Untradeable), 2x Cosmetic Crate (Untradeable)",
+      "isNew": true
+    },
+    {
+      "code": "BIGGESTUPDATESEA2NEXT",
+      "reward": "$250k, 400 Gems, 5x Passive Shard, 10x Clan Reroll, 35x Trait Reroll, 45x Race Reroll, 20x Haki Color Reroll",
+      "isNew": true
+    },
+    {
       "code": "INSANE530KCCUTYSM",
       "status": "new",
       "levelReq": "TBD / 10k+",
